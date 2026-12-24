@@ -1,0 +1,21 @@
+SALON PERFORMANCE SUMMARY
+Completed appointments: 8
+Total revenue: Rs. 9400.00
+Average bill: Rs. 1175.00
+
+REVENUE BY SERVICE
+Facial: 2 appointments, Rs. 2500.00
+Hair Spa: 1 appointments, Rs. 1400.00
+Haircut: 1 appointments, Rs. 650.00
+Manicure: 1 appointments, Rs. 550.00
+Massage: 2 appointments, Rs. 3600.00
+Pedicure: 1 appointments, Rs. 700.00
+
+CUSTOMER VISIT COUNTS
+Aarav Shah: 1
+Asha Mehta: 2
+Kabir Joshi: 1
+Mira Desai: 1
+Neha Patel: 2
+Riya Sharma: 2
+Sara Khan: 1
